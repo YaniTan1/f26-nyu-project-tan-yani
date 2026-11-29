@@ -107,8 +107,7 @@ link.addEventListener("click", () => {
 
   render();
   
-  container.querySelectorAll("button")[heritageItems.indexOf(item)].focus();
-});
+[...container.querySelectorAll(".heritage-card")].find((c) => c.querySelector("h3").textContent === item.title).querySelector("button").focus();});
 
     if (item.imageUrl) {
       const image = document.createElement("img");
