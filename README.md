@@ -8,6 +8,23 @@
 
 ### Week 11 - Nov 23, 2026
 
+**Main user story:** As a visitor interested in Chinese intangible cultural heritage, I want to search and explore traditional crafts so that I can discover and learn about different cultural traditions.
+
+**Live page:** https://yanitan1.github.io/f26-nyu-project-tan-yani/
+
+**Punch list results**
+- Must-ship items finished: Search filtering, no-results feedback, clearing the search to restore all traditions, Learn More / Show Less interactions, keyboard focus behavior, and responsive layout checks.
+- Items I cut, and why: I prioritized the main search-and-explore experience and final usability fixes over additional features that were outside the main user story.
+
+**What my user test showed:** Testing revealed a keyboard focus issue when a user searched and then clicked Learn More. The previous code used the original array index to locate a button, which did not work reliably when the list was filtered. I changed it to locate the card by its title and focus its button. I also tested search terms such as "bamboo," uppercase text with extra spaces, and a keyword with no matches. The search now filters correctly, displays feedback for no results, and restores all six cards when the search is cleared.
+
+**What changed since my Week 4 mockup, and why (if anything):** I added interactive search, dynamic card rendering, expandable heritage descriptions, and responsive adjustments. These changes make the page more functional and help visitors explore heritage traditions more easily.
+
+**The hardest problem this semester, and how I solved it:** The hardest part was understanding how JavaScript state, DOM rendering, and user interactions work together. I gradually moved from directly changing page elements to using a render() function that rebuilds the page based on state. Debugging through testing, screenshots, and the Console helped me understand and fix unexpected behavior.
+
+**What I'd build next if I had more time:** I would add more heritage traditions, improve the search experience, and make the regional exploration section more interactive with additional information and navigation.
+
+**AI use:** I used AI to help understand debug errors.
 This week's audit focused on evaluating whether the website meets the main user story
 and identifying usability issues through peer user testing.
 
