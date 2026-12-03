@@ -270,6 +270,7 @@ font: inherit;
 
 .map-description {
   flex: 1;
+     padding: 24px;
 }
 
 .map-description h2 {
