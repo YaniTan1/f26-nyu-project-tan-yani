@@ -93,7 +93,6 @@ CUT
 
 **Event Plan**
 User story: As a visitor, I want to search for traditional Chinese crafts by keyword so that I can quickly find heritage traditions that interest me.
-What changed:
 
 **User story:** As a visitor, I want to search for traditional Chinese crafts by keyword so that I can quickly find heritage traditions that interest me.
 
