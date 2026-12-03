@@ -563,3 +563,10 @@ nav ul {
 .heritage-search input::placeholder {
   color: #9b8878;
 }
+.heritage-teaser {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #766858;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
