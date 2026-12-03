@@ -2,6 +2,7 @@
 const heritageItems = [
   {
     title: "Traditional Chinese Lacquer Art",
+      teaser: "A traditional craft using layers of lacquer to create durable, decorative surfaces.",
     description:
       "Discover the beauty of natural lacquer, built through layers of traditional craftsmanship.",
     imageUrl: "images/大漆daqi.png",
@@ -9,6 +10,7 @@ const heritageItems = [
   },
   {
     title: "Eggshell Lacquer Art",
+      teaser: "Delicate eggshell fragments create intricate textures and patterns.",
     description:
       "Explore delicate eggshell inlay and the intricate patterns created by traditional lacquer artisans.",
     imageUrl: "images/蛋壳漆eggshell-lacquer.png",
@@ -16,6 +18,7 @@ const heritageItems = [
   },
   {
     title: "Bamboo Filament Inlay",
+      teaser: "Fine bamboo strands are woven into detailed decorative designs.",
     description:
       "Discover the delicate bamboo filaments arranged into intricate decorative patterns.",
     imageUrl: "images/竹丝扣瓷bamboo-porcelain.png",
@@ -23,6 +26,7 @@ const heritageItems = [
   },
     {
     title: "Traditional Woodwork",
+        teaser: "Skilled woodworking transforms natural wood into functional and artistic objects.",
     description:
       "Explore traditional Chinese woodworking through intricate carving and skilled craftsmanship.",
 imageUrl: "images/woodwork.png",
@@ -30,6 +34,7 @@ imageUrl: "images/woodwork.png",
   },
     {
     title: "Cashmere Felt",
+        teaser: "Soft cashmere fibers are shaped into warm, textured handmade pieces.",
     description:
       "Discover the traditional craft of transforming soft cashmere fibers into beautiful felted textiles.",
     imageUrl: "images/cashmere-felt.png",
@@ -37,6 +42,7 @@ imageUrl: "images/woodwork.png",
   },
   {
     title: "Leather Weaving",
+      teaser: "Leather strips are interlaced to create distinctive patterns and textures.",
     description:
       "Explore the art of weaving leather strips into intricate patterns and handcrafted objects.",
     imageUrl: "images/leather-weaving.png",
@@ -81,6 +87,7 @@ function render() {
     // Create the card and its content
     const card = document.createElement("article");
     const title = document.createElement("h3");
+      const teaser = document.createElement("p");
     const description = document.createElement("p");
    const link = document.createElement("button");
 link.type = "button";
@@ -90,6 +97,8 @@ link.setAttribute("aria-expanded", "false");
 
     // Set text content
     title.textContent = item.title;
+      teaser.textContent = item.teaser;
+teaser.className = "heritage-teaser";
     description.textContent = item.description;
     description.classList.add("is-hidden");
     link.textContent = "Learn More";
@@ -119,6 +128,7 @@ link.addEventListener("click", () => {
 
     // Assemble the card
     card.appendChild(title);
+      card.appendChild(teaser);
     card.appendChild(description);
     card.appendChild(link);
 
