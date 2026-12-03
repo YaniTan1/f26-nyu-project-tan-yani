@@ -6,31 +6,29 @@
 
 ## Project Log
 
-### Week 11 - Nov 23, 2026
+### Week 11 — Dec 3, 2026
 
-**Main user story:** As a visitor interested in Chinese intangible cultural heritage, I want to search and explore traditional crafts so that I can discover and learn about different cultural traditions.
+**Main user story:** As a visitor interested in Chinese intangible cultural heritage, I want to search and explore traditional crafts so that I can discover different cultural traditions.
 
 **Live page:** https://yanitan1.github.io/f26-nyu-project-tan-yani/
 
 **Punch list results**
-- Must-ship items finished: Search filtering, no-results feedback, clearing the search to restore all traditions, Learn More / Show Less interactions, keyboard focus behavior, and responsive layout checks.
-- Items I cut, and why: I prioritized the main search-and-explore experience and final usability fixes over additional features that were outside the main user story.
 
-**What my user test showed:** Testing revealed a keyboard focus issue when a user searched and then clicked Learn More. The previous code used the original array index to locate a button, which did not work reliably when the list was filtered. I changed it to locate the card by its title and focus its button. I also tested search terms such as "bamboo," uppercase text with extra spaces, and a keyword with no matches. The search now filters correctly, displays feedback for no results, and restores all six cards when the search is cleared.
+- **Must-ship items finished:** Search filtering, no-results feedback, clearing search, expandable heritage descriptions, keyboard focus management, short teaser descriptions for all six heritage cards, and responsive layout improvements.
+- **Additional fixes:** Removed the negative top margin that caused hero video overlap, improved the regional section spacing, clarified that regional maps are coming soon, and fixed the tea products button styling.
+- **Items cut:** Additional interactive features beyond the main search-and-explore experience were deprioritized to focus on completing the core user story, usability, and accessibility before the deadline.
 
-**What changed since my Week 4 mockup, and why (if anything):** I added interactive search, dynamic card rendering, expandable heritage descriptions, and responsive adjustments. These changes make the page more functional and help visitors explore heritage traditions more easily.
+**What my user test showed:** The tester successfully searched for "woodwork," opened and closed a heritage card, searched for a nonexistent keyword, cleared the search, and opened cards while searching. All interactions worked. The keyboard focus issue was fixed by locating the correct card based on its title rather than its original array index. The Console remained clean during testing.
 
-**The hardest problem this semester, and how I solved it:** The hardest part was understanding how JavaScript state, DOM rendering, and user interactions work together. I gradually moved from directly changing page elements to using a render() function that rebuilds the page based on state. Debugging through testing, screenshots, and the Console helped me understand and fix unexpected behavior.
+**Navigation feedback:** [Add the tester's specific navigation comment and explain what you changed or why you kept the existing navigation.]
 
-**What I'd build next if I had more time:** I would add more heritage traditions, improve the search experience, and make the regional exploration section more interactive with additional information and navigation.
+**What changed since my Week 4 mockup, and why:** I added functional keyword search and dynamic card filtering instead of relying on static content. I also added expandable descriptions and short teaser text to make the heritage information easier to scan.
 
-**AI use:** I used AI to help understand debug errors.
-This week's audit focused on evaluating whether the website meets the main user story
-and identifying usability issues through peer user testing.
+**The hardest problem this semester, and how I solved it:** The hardest challenge was managing JavaScript state and dynamically rendering interactive cards. I used a centralized render function to keep search results, expanded descriptions, and keyboard focus consistent.
 
-The audit helped identify areas for improvement in usability, navigation, and
-responsive design. The user test provided insights into how users interact with
-the website without guidance.
+**What I'd build next if I had more time:** I would add interactive regional maps, expand the heritage collection, and develop more detailed connections between traditional crafts and contemporary products.
+
+**AI use:** I used AI to understand JavaScript concepts, debug code, improve accessibility, identify usability issues, generate test scenarios, and refine project documentation. I reviewed and tested the suggested changes before implementing them.
 
 ---
 
